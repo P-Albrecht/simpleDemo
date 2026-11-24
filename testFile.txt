@@ -11,12 +11,14 @@ class C1 (a , b , c ) {
     function F1 ( fff ) { 
         let xxx = zzz;
         let xxx = fff;
+        let yyy = fff;
         let yyy;
     }
 
     function F2 ( ) { 
         let aaa = bbb;
-        let aaa = ccc;
+        let bbb = aaa;
+        let bbb = aaa;
     }
 
 }
