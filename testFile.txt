@@ -1,4 +1,4 @@
-import { C2 } from './bridgeTest2.txt';
+import { C2 } from './bridgeTest2';
 
 let aaa ;
 let bbb ;
