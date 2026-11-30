@@ -1,4 +1,4 @@
-import { C3 } from '../refFile.txt';
+import { C3 } from '../refFile';
 
 function F5 ( ) { 
     let ccc ;
